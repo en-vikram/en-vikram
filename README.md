@@ -5,8 +5,8 @@
 <p align="center">
 <a href="https://hamrotalim.com"><img src="assets/talim.svg" width="49%" alt="Hamro Talim"></a>
 <a href="https://shushant.com.np"><img src="assets/desktop.svg" width="49%" alt="My desktop"></a>
-<a href="https://github.com/en-shushant/nepal-address-data"><img src="assets/address.svg" width="49%" alt="Nepal address data"></a>
-<a href="https://github.com/en-shushant/hulaki"><img src="assets/hulaki.svg" width="49%" alt="Hulaki"></a>
+<a href="https://github.com/en-vikram/nepal-address-data"><img src="assets/address.svg" width="49%" alt="Nepal address data"></a>
+<a href="https://github.com/en-vikram/hulaki"><img src="assets/hulaki.svg" width="49%" alt="Hulaki"></a>
 </p>
 
 <details>
