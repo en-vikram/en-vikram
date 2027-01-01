@@ -1,4 +1,4 @@
-<p align="center"><a href="https://shushant.com.np"><img src="assets/header.svg" width="100%" alt="Shushant Sigdel, Co-Founder of Envision Analytics, Kathmandu"></a></p>
+<p align="center"><a href="https://shushant.com.np"><img src="assets/header.svg" width="100%" alt="Vikram, Co-Founder of Envision Analytics, Kathmandu"></a></p>
 
 <p align="center"><img src="assets/stats.svg" width="100%" alt="Hamro Talim: 51+ partner institutes, 520+ training programs, 10,284+ certificates issued"></p>
 
