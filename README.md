@@ -1,10 +1,9 @@
-<p align="center"><a href="https://shushant.com.np"><img src="assets/header.svg" width="100%" alt="Vikram, Co-Founder of Envision Analytics, Kathmandu"></a></p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Vikram, Co-Founder of Envision Analytics, Kathmandu"></p>
 
 <p align="center"><img src="assets/stats.svg" width="100%" alt="Hamro Talim: 51+ partner institutes, 520+ training programs, 10,284+ certificates issued"></p>
 
 <p align="center">
 <a href="https://hamrotalim.com"><img src="assets/talim.svg" width="49%" alt="Hamro Talim"></a>
-<a href="https://shushant.com.np"><img src="assets/desktop.svg" width="49%" alt="My desktop"></a>
 <a href="https://github.com/en-vikram/nepal-address-data"><img src="assets/address.svg" width="49%" alt="Nepal address data"></a>
 <a href="https://github.com/en-vikram/hulaki"><img src="assets/hulaki.svg" width="49%" alt="Hulaki"></a>
 </p>
